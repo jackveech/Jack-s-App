@@ -10,9 +10,22 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-      return MaterialApp(
-          title: "Jack\'s App",
-      );
+    return MaterialApp(
+      title: "Jack\'s App",
+      home: Scaffold(
+        appBar: AppBar(title: const Text("Jack\'s App")),
+        body: const Column(
+          children: [
+            TextField(
+              obscureText: true,
+              enableSuggestions: false,
+              autocorrect: false,
+              decoration: const InputDecoration(hintText: "Search for a model?"),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
 

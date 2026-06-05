@@ -1,0 +1,1 @@
+ /Users/jackveech/StudioProjects/Jack's\ App/jacksapp2/.dart_tool/flutter_build/ffea10d3945d0ce700091911704fd369/native_assets.json: 
